@@ -17,7 +17,7 @@ export function LessonCard({ title, description, icon: Icon, href, className }: 
     <CardWrapper
       href={href}
       className={cn(
-        "group block transition-all duration-300 hover:-translate-y-1",
+        "group block transition-all duration-300 hover:-translate-y-1 cursor-pointer",
         className
       )}
     >

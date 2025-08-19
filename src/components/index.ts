@@ -1,5 +1,8 @@
 export { ThemeToggle } from "./theme-toggle"
+export { ThemeToggleHeader } from "./theme-toggle-header"
 export { LessonCard } from "./lesson-card"
 export { ThemeProvider } from "./theme-provider"
+export { Header } from "./header"
+export { Footer } from "./footer"
 export { Button } from "./ui/button"
 export { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "./ui/card"
